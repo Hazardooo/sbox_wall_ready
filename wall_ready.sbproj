@@ -1,0 +1,23 @@
+{
+  "Title": "Wall Ready",
+  "Type": "addon",
+  "Org": "local",
+  "OrgTitle": null,
+  "Ident": "wall_ready",
+  "Schema": 1,
+  "IncludeSourceFiles": false,
+  "Resources": "wall_ready.csx",
+  "PublishUsedAssetsOnly": true,
+  "PackageReferences": [],
+  "EditorReferences": null,
+  "Mounts": null,
+  "IsStandaloneOnly": false,
+  "AI": {
+    "EnableMcpCommunication": true
+  },
+  "Metadata": {
+    "StartupScene": "scenes/testing_scene.scene",
+    "ParentPackage": "facepunch.sandbox",
+    "WorkshopId": 3865299340
+  }
+}

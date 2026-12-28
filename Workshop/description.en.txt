@@ -1,0 +1,17 @@
+[b]Walk up to a wall and your character raises the barrel. Step back or turn away to bring the weapon down.[/b]
+
+Wall Ready adds an automatic close-quarters stance to s&box Sandbox. You see the movement in first person, and other players see your character lift the weapon with both hands.
+
+[h2]Try it at a doorway[/h2]
+[list]
+[*]Approach the door with an M4A1. The closer you get, the higher the barrel rises.
+[*]Switch to a USP. A pistol can get closer to the door before you need to lift it.
+[*]At close contact, primary fire is blocked without spending rounds. Step clear and you can fire again.
+[/list]
+
+[h2]Compatibility[/h2]
+Enable Wall Ready in Sandbox. No extra keys, weapon packs or other addons are required. Works with standard pistols, SMGs, rifles and shotguns. Custom weapons that handle input, animation or damage differently may need support.
+
+The host checks the obstruction independently and cancels blocked hits on players and other targets that use the standard damage event.
+
+[url=https://github.com/Hazardooo/sbox_wall_ready]Source code and compatibility notes[/url]

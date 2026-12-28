@@ -1,0 +1,1 @@
+Initial release. Automatic weapon raise, third-person animation, primary fire blocking and host-side damage checks.
